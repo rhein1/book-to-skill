@@ -18,6 +18,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   screen instead of being buried mid-page.
 
 ### Security
+- **Repository exposure checks on pull requests and default-branch pushes** —
+  adds a read-only, immutable-pinned workflow that scans changed history for
+  newly introduced credentials and wallet-address candidates.
 - **DOCX XXE / Billion Laughs hardening** — the DOCX extractor now scans the
   archive and rejects any XML part that declares a DTD or entities before
   parsing, blocking XML external-entity and entity-expansion attacks (#53, #54).
